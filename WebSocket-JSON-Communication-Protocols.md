@@ -5,8 +5,8 @@ Requests user info and tweets for the "Guess the Tweet" game mode.
 
 ```json
 {
-  request: userinfo,
-  handle: ...
+  "request": "userinfo",
+  "handle": ...
 }
 ```
 
