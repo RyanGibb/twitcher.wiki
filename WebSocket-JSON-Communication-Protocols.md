@@ -35,11 +35,11 @@ User info and tweets, for the "Guess the Tweet" game mode.
     "profile_pic_url": ...,
     "recent_tweets": [
         "body": ...,
-        "timestamp": ..
+        "timestamp": ...
       },
       {
         "body": ...,
-        "timestamp": ..
+        "timestamp": ...
       },
       ...
     ]
